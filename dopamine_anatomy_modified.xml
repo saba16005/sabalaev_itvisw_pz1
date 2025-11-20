@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ScholarpediaArticle xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="dopamine_anatomy_modified.xsd" articleID="3737" year="2007">
+  <Metadata>
+    <Title>Dopamine anatomy</Title>
+  </Metadata>
+  <AuthorInfo>
+    <Author authorID="jseamans" status="head_author" approved="true">
+      <Name>Jeremy Seamans</Name>
+      <Affiliation>Brain Research Centre, University of British Columbia, CANADA</Affiliation>
+    </Author>
+  </AuthorInfo>
+  <Body>
+    <Section title="Basic dopamine anatomy">
+      <Paragraph>
+                The dopaminergic innervation of the forebrain of mammals is constituted by... 
+                <Citation refID="Fallon1995"/>.
+            </Paragraph>
+      <Figure figID="F1">
+        <Image sourceURL="http://www.scholarpedia.org/w/images/1/1a/DA_anatomy_Fig1.jpg"/>
+        <Caption>Anatomy of a dopaminergic VTA neuron...</Caption>
+      </Figure>
+      <Paragraph>
+                DA neurons are unique in that their axon can emanate from a primary dendrite <FigureRef target="F1"/>.
+            </Paragraph>
+      <Paragraph>
+                Ascending dopaminergic fibers innervate a large number of subcortical and cortical structures... 
+                Structures of the basal ganglia, in particular the striatum, receive by far the densest dopaminergic input <FigureRef target="F2"/>.
+            </Paragraph>
+      <Figure figID="F2">
+        <Image sourceURL="http://www.scholarpedia.org/w/images/f/f3/Dopamine_anatomy_Fig2.jpg"/>
+        <Caption>Main projections of the midbrain DA system. DA fibers leave the VTA and terminate with dense collateralization in forebrain regions such as the ventral striatum and frontal cortex. Taken from Schultz 1999.</Caption>
+      </Figure>
+    </Section>
+    <Section title="Dopamine synapses">
+      <Paragraph>In the prefrontal cortex (PFC) of rats and primates, dopaminergic fibers make between 40-90% specialized synaptic contacts...</Paragraph>
+    </Section>
+    <Section title="Dopamine receptors">
+      <Paragraph>
+                All the DA receptors cloned so far are G protein-coupled receptors (GPCRs)... 
+                Unlike the fast ionotropic receptors... all GPCRs are essentially slow, metabotropic receptors that functionally modulate other receptor systems and/or 
+                ion channels (<Citation refID="Lachowicz1997"/>; <Citation refID="Missale1998"/>). 
+                Hence... activation of dopamine receptors... can be measured electrophysiologically 
+                (<Citation refID="Yang1996"/>).
+            </Paragraph>
+      <Paragraph>
+                There are at least five DA receptor subtypes in the CNS...
+                (see <Citation refID="Lachowicz1997"/>; 
+                <Citation refID="Missale1998"/>; 
+                <Citation refID="Zhuang2000"/>; 
+                <Citation refID="Jin2001"/>).
+            </Paragraph>
+    </Section>
+  </Body>
+  <References>
+    <CitationEntry citationID="Fallon1995">Fallon and Loughlin(1995).</CitationEntry>
+    <CitationEntry citationID="Missale1998">Missale et al (1998).</CitationEntry>
+    <CitationEntry citationID="Yang1996">Yang and Seamans(1996).</CitationEntry>
+    <CitationEntry citationID="Lachowicz1997">Lachowicz and Sibley(1997).</CitationEntry>
+    <CitationEntry citationID="Zhuang2000">Zhuang et al (2000).</CitationEntry>
+    <CitationEntry citationID="Jin2001">Jin et al (2001).</CitationEntry>
+  </References>
+  <SeeAlso>
+    <ExternalLink url="http://www.scholarpedia.org/article/Dopamine">Dopamine</ExternalLink>
+    <ExternalLink url="http://www.scholarpedia.org/article/Dopamine_modulation">Dopamine Modulation</ExternalLink>
+    <ExternalLink url="http://www.scholarpedia.org/article/Reward">Reward</ExternalLink>
+  </SeeAlso>
+  <ReviewStructure>
+    <Reviewer ReviewerID="Review_001">
+      <Comment>This article is so informative. I like it!</Comment>
+    </Reviewer>
+  </ReviewStructure>
+</ScholarpediaArticle>

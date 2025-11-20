@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+<xs:element name="ScholarpediaArticle">
+    <xs:complexType>
+        <xs:sequence>
+            <xs:element name="Metadata" type="MetadataType" />
+            <xs:element name="AuthorInfo" type="AuthorInfoType" />
+            <xs:element name="Abstract" type="AbstractType" />
+            <xs:element name="Body" type="BodyType" />
+            <xs:element name="References" type="ReferencesType" />
+            <xs:element name="SeeAlso" type="SeeAlsoType" />
+        </xs:sequence>
+        
+        <xs:attribute name="articleID" type="xs:string" use="required" />
+        <xs:attribute name="lang" type="xs:string" use="optional" />
+        <xs:attribute name="year" type="xs:gYear" use="optional" />
+    </xs:complexType>
+</xs:element>
+
+<xs:complexType name="MetadataType">
+    <xs:sequence>
+        <xs:element name="Title" type="xs:string" />
+    </xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="AuthorInfoType">
+    <xs:sequence>
+        <xs:element name="Author" type="AuthorType" maxOccurs="unbounded" />
+    </xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="AuthorType">
+    <xs:sequence>
+        <xs:element name="Name" type="xs:string" />
+        <xs:element name="Affiliation" type="xs:string" />
+    </xs:sequence>
+    <xs:attribute name="authorID" type="xs:string" use="required" />
+    <xs:attribute name="status" type="xs:string" use="optional" />
+</xs:complexType>
+
+<xs:complexType name="AbstractType">
+    <xs:sequence>
+        <xs:element name="Paragraph" type="ParagraphType" maxOccurs="unbounded" />
+    </xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="BodyType">
+    <xs:sequence>
+        <xs:element name="Section" type="SectionType" maxOccurs="unbounded" />
+    </xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="SectionType">
+    <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Paragraph" type="ParagraphType" />
+        <xs:element name="Figure" type="FigureType" />
+    </xs:choice>
+    <xs:attribute name="title" type="xs:string" use="required" />
+</xs:complexType>
+
+<xs:complexType name="FigureType">
+    <xs:sequence>
+        <xs:element name="Image">
+             <xs:complexType>
+                 <xs:attribute name="sourceURL" type="xs:anyURI" use="required" />
+             </xs:complexType>
+        </xs:element>
+        <xs:element name="Caption" type="xs:string" />
+    </xs:sequence>
+    <xs:attribute name="figID" type="xs:string" use="required" />
+</xs:complexType>
+
+<xs:complexType name="ReferencesType">
+    <xs:sequence>
+        <xs:element name="CitationEntry" type="CitationEntryType" maxOccurs="unbounded" />
+    </xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="SeeAlsoType">
+    <xs:sequence>
+        <xs:element name="ExternalLink" type="ExternalLinkType" maxOccurs="unbounded" />
+    </xs:sequence>
+</xs:complexType>
+
+<xs:complexType name="ParagraphType" mixed="true">
+    <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Citation" type="CitationRefType" />
+        <xs:element name="FigureRef" type="FigureRefType" />
+    </xs:choice>
+</xs:complexType>
+
+<xs:complexType name="CitationEntryType">
+     <xs:simpleContent>
+        <xs:extension base="xs:string">
+           <xs:attribute name="citationID" type="xs:string" use="required" />
+        </xs:extension>
+     </xs:simpleContent>
+ </xs:complexType>
+
+<xs:complexType name="ExternalLinkType">
+     <xs:simpleContent>
+        <xs:extension base="xs:string">
+            <xs:attribute name="url" type="xs:anyURI" use="required" />
+        </xs:extension>
+     </xs:simpleContent>
+ </xs:complexType>
+
+<xs:complexType name="CitationRefType">
+    <xs:attribute name="refID" type="xs:string" use="required" />
+</xs:complexType>
+
+<xs:complexType name="FigureRefType">
+    <xs:attribute name="target" type="xs:string" use="required" />
+</xs:complexType>
+
+</xs:schema>
